@@ -1,3 +1,7 @@
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/inijikin/news-image-20261203-v3/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard)
+[![reward](https://make.fun/badge/news-image-20261203/inijikin/news-image-20261203-v3/reward.svg)](https://make.fun/bounty/news-image-20261203)
+
 # The World in One Day — Thursday 3 December 2026
 
 One image summing up Thursday 3 December 2026 in world news: 36 stories,
